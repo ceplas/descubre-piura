@@ -63,6 +63,7 @@ dl{margin:8px 0 12px;display:grid;gap:6px}dl div{display:grid;grid-template-colu
 .channels{display:grid;gap:8px}@media(min-width:720px){.channels{grid-template-columns:1fr 1fr}}
 .ch{display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 12px;text-decoration:none;font-weight:600;color:var(--navy);min-height:48px}
 .ch i{width:28px;height:28px;color:var(--navy);flex:none}.ch svg{width:100%;height:100%}
+.survey{background:#fff;border:1px solid var(--line);border-top:6px solid var(--yellow);border-radius:18px;padding:16px}.survey p{margin:0 0 12px}
 .contact{background:#fff;border:1px solid var(--line);border-top:6px solid var(--red);border-radius:18px;padding:16px}.contact h3{margin:0;font-style:italic;font-weight:900;color:var(--navy);font-size:20px}.contact .org{margin:0 0 6px;color:var(--muted);font-size:14px}.cbtns{display:flex;flex-wrap:wrap;gap:8px}
 footer{background:var(--navy);color:#DCE6F5;padding:22px 16px;font-size:13px}
 footer .in{max-width:980px;margin:0 auto}footer a{color:#fff}
@@ -84,9 +85,9 @@ footer .in{max-width:980px;margin:0 auto}footer a{color:#fff}
   <h1><span class="" lang="es">Descubre</span><span class="" lang="en">Discover</span><span class="l2">Piura</span></h1>
   <div class="pill"><span class="" lang="es">Ciudad del eterno sol</span><span class="" lang="en">City of the eternal sun</span></div>
   <p class="" lang="es">Recorre el Centro Histórico: plazas, templos, museos y el sabor de la cocina piurana. Todo a pocos pasos.</p><p class="" lang="en">Walk around the historic centre: squares, churches, museums and the flavours of Piura’s cuisine, all within a few blocks.</p>
-  <div class="actions"><a class="btn solid" href="#ruta"><span class="" lang="es">Ruta sugerida</span><span class="" lang="en">Suggested route</span></a><a class="btn" href="#atractivos"><span class="" lang="es">Atractivos</span><span class="" lang="en">Attractions</span></a><a class="btn" href="#contacto"><span class="" lang="es">Contacto</span><span class="" lang="en">Contact</span></a></div>
+  <div class="actions"><a class="btn solid" href="#ruta"><span class="" lang="es">Ruta sugerida</span><span class="" lang="en">Suggested route</span></a><a class="btn" href="#atractivos"><span class="" lang="es">Atractivos</span><span class="" lang="en">Attractions</span></a><a class="btn" href="#contacto"><span class="" lang="es">Contacto</span><span class="" lang="en">Contact</span></a><a class="btn survey-link" href="encuesta.html"><span class="" lang="es">Encuesta</span><span class="" lang="en">Survey</span></a></div>
 </section>
-<p class="note"><span class="" lang="es">Versión prototipo en proceso de validación institucional. Los horarios pueden variar en feriados y festividades.</span><span class="" lang="en">Prototype version under institutional review. Opening hours may change on holidays and festivities.</span></p>
+<p class="note"><span class="" lang="es">Contenido validado por la Subgerencia de Desarrollo Turístico. Los horarios pueden variar en feriados y festividades.</span><span class="" lang="en">Content validated by the Tourism Development Office. Opening hours may change on holidays and festivities.</span></p>
 <main>
   <h2 id="ruta"><span class="" lang="es">Ruta sugerida a pie</span><span class="" lang="en">Suggested walking route</span></h2>
   <ol class="route"><li><a href="#plaza"><b>1</b><span class="" lang="es">Plaza de Armas de Piura</span><span class="" lang="en">Piura Main Square</span></a></li><li><a href="#catedral"><b>2</b><span class="" lang="es">Catedral de Piura</span><span class="" lang="en">Piura Cathedral</span></a></li><li><a href="#sanfrancisco"><b>3</b><span class="" lang="es">Iglesia San Francisco</span><span class="" lang="en">San Francisco Church</span></a></li><li><a href="#carmen"><b>4</b><span class="" lang="es">Santuario Nuestra Señora del Carmen</span><span class="" lang="en">Our Lady of Mount Carmel Sanctuary</span></a></li><li><a href="#casagrau"><b>5</b><span class="" lang="es">Casa Museo Gran Almirante Miguel Grau</span><span class="" lang="en">Admiral Miguel Grau House Museum</span></a></li><li><a href="#vicus"><b>6</b><span class="" lang="es">Museo Municipal Vicús</span><span class="" lang="en">Vicús Municipal Museum</span></a></li></ol>
@@ -239,8 +240,11 @@ footer .in{max-width:980px;margin:0 auto}footer a{color:#fff}
     <li><span class="" lang="es">En templos y museos respeta las indicaciones del personal y las normas sobre fotografías.</span><span class="" lang="en">In churches and museums, follow staff instructions and photography rules.</span></li>
     <li><span class="" lang="es">Los horarios pueden variar en feriados y festividades: confírmalos antes de ir.</span><span class="" lang="en">Opening hours may change on holidays and festivities: confirm them before you go.</span></li>
   </ul>
-  <h2><span class="" lang="es">Tu opinión nos ayuda</span><span class="" lang="en">Your opinion helps us</span></h2>
-  <p class="" lang="es">El formulario de opinión se habilitará cuando la Subgerencia lo apruebe. Mientras tanto, puedes dejar tu comentario en el Centro de Información Turística.</p><p class="" lang="en">The feedback form will be enabled once approved by the Tourism Development Office. Meanwhile, you can leave your comments at the Tourist Information Centre.</p>
+  <h2 id="opinion"><span class="" lang="es">Tu opinión nos ayuda</span><span class="" lang="en">Your opinion helps us</span></h2>
+  <div class="survey">
+    <p class="" lang="es">Cuéntanos cómo te fue con esta guía. Son 8 afirmaciones y 3 preguntas breves: toma alrededor de un minuto. La encuesta es anónima y no pide nombre, documento ni datos de contacto.</p><p class="" lang="en">Tell us how this guide worked for you. It has 8 statements and 3 short questions and takes about one minute. The survey is anonymous: it does not ask for your name, ID or contact details.</p>
+    <a class="btn solid survey-link" href="encuesta.html"><span class="" lang="es">Responder la encuesta</span><span class="" lang="en">Answer the survey</span> →</a>
+  </div>
   <h2 id="contacto"><span class="" lang="es">¿Necesitas orientación?</span><span class="" lang="en">Need help?</span></h2>
   <div class="contact">
     <h3><span class="" lang="es">Oficina de Información Turística</span><span class="" lang="en">Tourist Information Office</span></h3>
@@ -262,7 +266,7 @@ footer .in{max-width:980px;margin:0 auto}footer a{color:#fff}
 </main>
 <footer><div class="in">
   <p><b><span class="" lang="es">Fuentes</span><span class="" lang="en">Sources</span>:</b> Andina (Zuta Dávila, 2025); RPP (2025); MINCETUR (2024), Estudio del nivel de satisfacción del turista en Piura; Municipalidad Provincial de Piura (2025-2026), Memoria de Gestión Anual 2025 y gob.pe; páginas oficiales de la Basílica Catedral de Piura, la Iglesia San Francisco de Piura, Santuario Nuestra Señora del Carmen y Museos Navales del Perú; ILAM, Directorio Latinoamericano de Recursos Patrimoniales; deperu.com (2026); Ministerio de Cultura, Museos del Perú; Indecopi (2026); El Peruano (2026); Diario Correo (2026); Marvelous Peru (2025).</p>
-  <p><span class="" lang="es">Última actualización</span><span class="" lang="en">Last update</span>: 16 de noviembre de 2026. <span class="" lang="es">Contenido sujeto a validación de la Subgerencia de Desarrollo Turístico.</span><span class="" lang="en">Content subject to review by the Tourism Development Office.</span></p>
+  <p><span class="" lang="es">Última actualización</span><span class="" lang="en">Last update</span>: 8 de diciembre de 2026. <span class="" lang="es">Contenido validado por la Subgerencia de Desarrollo Turístico de la Municipalidad Provincial de Piura (Carta N.° 570-2026-SGDT-MPP, 7 de diciembre de 2026).</span><span class="" lang="en">Content validated by the Tourism Development Office of the Provincial Municipality of Piura (Letter No. 570-2026-SGDT-MPP, 7 December 2026).</span></p>
   <p><span class="" lang="es">Propuesta elaborada en el marco de las Prácticas Preprofesionales II – Escuela de Administración en Turismo y Hotelería, Universidad César Vallejo.</span><span class="" lang="en">Proposal prepared as part of a pre-professional internship (Universidad César Vallejo).</span></p>
 </div></footer>
 <script>
@@ -272,8 +276,12 @@ footer .in{max-width:980px;margin:0 auto}footer a{color:#fff}
     es.setAttribute('aria-pressed', l==='es'); en.setAttribute('aria-pressed', l==='en');
     try{ localStorage.setItem('lang', l) }catch(e){} }
   es.onclick=function(){set('es')}; en.onclick=function(){set('en')};
-  var saved=null; try{ saved=localStorage.getItem('lang') }catch(e){}
+  var saved=new URLSearchParams(location.search).get('lang'); if(saved!=='es'&&saved!=='en'){ saved=null; try{ saved=localStorage.getItem('lang') }catch(e){} }
   if(saved){ set(saved) } else if((navigator.language||'').slice(0,2)!=='es'){ set('en') }
+  var src=(new URLSearchParams(location.search).get('src')||'').replace(/[^a-z0-9_-]/gi,'').slice(0,20);
+  function links(){ var l=b.classList.contains('en')?'en':'es';
+    document.querySelectorAll('a.survey-link').forEach(function(x){ x.href='encuesta.html?lang='+l+(src?'&src='+src:''); }); }
+  links(); es.addEventListener('click',links); en.addEventListener('click',links);
 })();
 </script>
 <!-- MEDICIÓN DE ESCANEOS (opcional): pegar aquí el fragmento de GoatCounter o Google Analytics 4 de la cuenta institucional.
